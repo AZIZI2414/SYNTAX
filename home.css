@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url('come2.png'); 
+    background-size: cover;
+    background-position: center;
+    color: #000; 
+    min-height: 100vh; 
+}
+
+
+header {
+    padding: 40px 80px;
+    position: relative;
+    z-index: 10;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    color: #ffffff; 
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+    color: #fefdfd;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+.hero-section {
+    display: flex;
+    padding: 0 80px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    height: calc(100vh - 120px);
+    position: relative;
+    z-index: 10;
+}
+
+
+.left-content {
+    flex: 1;
+    max-width: 400px;
+}
+
+
+.worker-frame {
+    width: 100%;
+    height: 450px; 
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+
+.main-worker-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 5vw;
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+footer {
+    width: 100%;
+    padding: 20px 80px; /* Nipis je */
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Garis halus kat atas footer */
+    position: relative;
+    z-index: 10;
+    margin-top: auto; /* Membantu tolak ke bawah kalau pakai flex */
+}
+
+footer p {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.847); /* Warna kelabu malap supaya tak ganggu main content */
+    text-transform: uppercase;
+}
+
+/* Untuk pastikan footer sentiasa kat bawah kalau content sikit */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
